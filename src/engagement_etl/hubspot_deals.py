@@ -36,9 +36,25 @@ class HubSpotDealsClient:
         "hubspot_owner_id",
         "createdate",
         "hs_lastmodifieddate",
-        # 추가 속성
-        "confirmation_of_sales_secured",  # 판매가능성
-        "product_hr",  # 제품
+        # Sales Aggregate 매핑용 추가 속성 (2025-12-07)
+        "confirmation_of_sales_secured",  # 판매가능성 (확정/확보/가능성중간/가능성낮음/미정)
+        "deal_status",  # Deal Status (AA, M, D1-3, I1-2)
+        "hs_deal_stage_probability",  # Deal probability (0-100)
+        "considered_product",  # 도입고려제품 (inHR+, ATS, 역량검사, 매칭)
+        "customer_response_status_for_quote",  # 고객회신상태
+        "decision_maker_approval_status",  # 결정권자승인상태
+        "contract_amount_at_list_price",  # 계약금액_정가
+        "discount_application_status",  # 할인적용여부
+        "expected_implementation_date",  # 도입예정시기
+        "hs_forecast_amount",  # 예측 금액
+        "hs_forecast_probability",  # 예측 확률
+        "follow_up_status",  # 팔로업 여부
+        "follow_up_1",  # 팔로업 상태 요약
+        "hs_is_stalled",  # 정체 여부
+        "product_hr",  # 제품 (레거시)
+        # 영업팀 주관 평가 필드 (2025-12-07)
+        "customer_response_rating",  # 고객반응 (상/중/하)
+        "interested_features",  # 관심기능 (자유 입력)
     ]
 
     def __init__(self, api_key: str = None):
@@ -172,9 +188,24 @@ class HubSpotDealsClient:
             except (TypeError, IndexError):
                 pass
 
-        # 추가 속성을 JSON으로 저장
+        # 추가 속성 파싱
+        def parse_float(value):
+            if value is None or value == "":
+                return None
+            try:
+                return float(value)
+            except (ValueError, TypeError):
+                return None
+
+        def parse_bool(value):
+            if value is None:
+                return None
+            if isinstance(value, bool):
+                return value
+            return str(value).lower() in ("true", "yes", "1")
+
+        # 추가 속성을 JSON으로 저장 (레거시용)
         extra_props = {
-            "confirmation_of_sales_secured": props.get("confirmation_of_sales_secured"),
             "product_hr": props.get("product_hr"),
         }
         # None 값 제거
@@ -194,6 +225,24 @@ class HubSpotDealsClient:
             "hubspot_updated_at": props.get("hs_lastmodifieddate"),
             "contact_ids": contact_ids,
             "properties": extra_props if extra_props else None,
+            # Sales Aggregate 매핑용 추가 필드
+            "confirmation_of_sales_secured": props.get("confirmation_of_sales_secured"),
+            "deal_status_custom": props.get("deal_status"),
+            "deal_stage_probability": parse_float(props.get("hs_deal_stage_probability")),
+            "considered_product": props.get("considered_product"),
+            "customer_response_status": props.get("customer_response_status_for_quote"),
+            "decision_maker_approval_status": props.get("decision_maker_approval_status"),
+            "contract_amount_list_price": parse_float(props.get("contract_amount_at_list_price")),
+            "discount_applied": parse_bool(props.get("discount_application_status")),
+            "expected_implementation_date": props.get("expected_implementation_date")[:10] if props.get("expected_implementation_date") else None,
+            "forecast_amount": parse_float(props.get("hs_forecast_amount")),
+            "forecast_probability": parse_float(props.get("hs_forecast_probability")),
+            "follow_up_status": parse_bool(props.get("follow_up_status")),
+            "follow_up_summary": props.get("follow_up_1"),
+            "is_stalled": parse_bool(props.get("hs_is_stalled")),
+            # 영업팀 주관 평가 필드
+            "customer_response_rating": props.get("customer_response_rating"),
+            "interested_features": props.get("interested_features"),
         }
 
     def fetch_deal_by_id(self, deal_id: str) -> Optional[dict]:

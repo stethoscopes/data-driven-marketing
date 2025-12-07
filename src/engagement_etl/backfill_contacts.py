@@ -54,7 +54,7 @@ def fetch_all_contacts(api_key: str) -> list[dict]:
     while True:
         params = {
             "limit": 100,
-            "properties": "email,firstname,lastname,company,jobtitle,createdate,lifecyclestage",
+            "properties": "email,firstname,lastname,company,jobtitle,createdate,lifecyclestage,hdot_combined_email_agreement,customer_mkt_score",
             "associations": "companies"
         }
         if after:
@@ -80,6 +80,14 @@ def fetch_all_contacts(api_key: str) -> list[dict]:
                 company_id = companies[0].get("id") if companies else None
 
                 job_title = props.get("jobtitle")
+
+                # 신뢰형성 필드
+                hdot_agreement = props.get("hdot_combined_email_agreement")
+                hdot_email_agreement = True if hdot_agreement == "true" else (False if hdot_agreement == "false" else None)
+
+                customer_mkt_score_raw = props.get("customer_mkt_score")
+                customer_mkt_score = float(customer_mkt_score_raw) if customer_mkt_score_raw else None
+
                 lead = {
                     "lead_id": contact["id"],
                     "email": email,
@@ -90,6 +98,8 @@ def fetch_all_contacts(api_key: str) -> list[dict]:
                     "job_title": job_title,
                     "jobtitle_seniority": classify_seniority(job_title),
                     "lifecyclestage": map_lifecycle_stage(props.get("lifecyclestage")),
+                    "hdot_email_agreement": hdot_email_agreement,
+                    "customer_mkt_score": customer_mkt_score,
                 }
                 all_leads.append(lead)
 

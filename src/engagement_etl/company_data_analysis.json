@@ -1,0 +1,890 @@
+{
+  "total_companies": 21855,
+  "analyzed_at": "2025-12-07T03:16:12.347524",
+  "fields": [
+    {
+      "field": "createdate",
+      "filled_count": 21855,
+      "total_count": 21855,
+      "fill_rate": 100.0,
+      "samples": [
+        "2022-04-14T02:43:05.650Z",
+        "2022-04-14T02:43:05.648Z",
+        "2022-04-14T02:43:05.660Z"
+      ]
+    },
+    {
+      "field": "hdot_customer_type",
+      "filled_count": 21855,
+      "total_count": 21855,
+      "fill_rate": 100.0,
+      "samples": [
+        "New",
+        "Customer"
+      ]
+    },
+    {
+      "field": "hs_lastmodifieddate",
+      "filled_count": 21855,
+      "total_count": 21855,
+      "fill_rate": 100.0,
+      "samples": [
+        "2025-09-12T01:20:46.643Z",
+        "2025-09-12T01:20:48.787Z",
+        "2025-09-12T01:20:38.219Z"
+      ]
+    },
+    {
+      "field": "hs_num_open_deals",
+      "filled_count": 21855,
+      "total_count": 21855,
+      "fill_rate": 100.0,
+      "samples": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "field": "hs_object_id",
+      "filled_count": 21855,
+      "total_count": 21855,
+      "fill_rate": 100.0,
+      "samples": [
+        "8460297388",
+        "8460297398",
+        "8460297474"
+      ]
+    },
+    {
+      "field": "num_associated_contacts",
+      "filled_count": 21853,
+      "total_count": 21855,
+      "fill_rate": 99.99,
+      "samples": [
+        "2",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "field": "name",
+      "filled_count": 21387,
+      "total_count": 21855,
+      "fill_rate": 97.86,
+      "samples": [
+        "지속가능발전소",
+        "플라나",
+        "태안모터스"
+      ]
+    },
+    {
+      "field": "lifecyclestage",
+      "filled_count": 20890,
+      "total_count": 21855,
+      "fill_rate": 95.58,
+      "samples": [
+        "other",
+        "1643490002"
+      ]
+    },
+    {
+      "field": "hs_analytics_latest_source",
+      "filled_count": 19919,
+      "total_count": 21855,
+      "fill_rate": 91.14,
+      "samples": [
+        "DIRECT_TRAFFIC",
+        "OFFLINE",
+        "EMAIL_MARKETING"
+      ]
+    },
+    {
+      "field": "hs_analytics_source",
+      "filled_count": 19919,
+      "total_count": 21855,
+      "fill_rate": 91.14,
+      "samples": [
+        "OFFLINE",
+        "EMAIL_MARKETING",
+        "OTHER_CAMPAIGNS"
+      ]
+    },
+    {
+      "field": "first_contact_createdate",
+      "filled_count": 19739,
+      "total_count": 21855,
+      "fill_rate": 90.32,
+      "samples": [
+        "2022-04-11T00:39:18.799Z",
+        "2022-07-22T08:54:19.523Z",
+        "2023-10-23T06:07:51.666Z"
+      ]
+    },
+    {
+      "field": "hs_analytics_first_timestamp",
+      "filled_count": 19739,
+      "total_count": 21855,
+      "fill_rate": 90.32,
+      "samples": [
+        "2022-04-11T00:39:00Z",
+        "2022-07-22T08:54:00Z",
+        "2023-10-23T06:07:00Z"
+      ]
+    },
+    {
+      "field": "hs_analytics_num_page_views",
+      "filled_count": 19739,
+      "total_count": 21855,
+      "fill_rate": 90.32,
+      "samples": [
+        "7",
+        "0",
+        "25"
+      ]
+    },
+    {
+      "field": "hs_analytics_num_visits",
+      "filled_count": 19739,
+      "total_count": 21855,
+      "fill_rate": 90.32,
+      "samples": [
+        "5",
+        "0",
+        "13"
+      ]
+    },
+    {
+      "field": "first_deal_created_date",
+      "filled_count": 19627,
+      "total_count": 21855,
+      "fill_rate": 89.81,
+      "samples": [
+        "2025-08-04T03:40:15.586Z",
+        "2025-08-04T03:40:07.718Z",
+        "2023-03-01T04:56:18.783Z"
+      ]
+    },
+    {
+      "field": "num_associated_deals",
+      "filled_count": 19627,
+      "total_count": 21855,
+      "fill_rate": 89.81,
+      "samples": [
+        "1",
+        "3",
+        "2"
+      ]
+    },
+    {
+      "field": "website",
+      "filled_count": 18752,
+      "total_count": 21855,
+      "fill_rate": 85.8,
+      "samples": [
+        "whosgood.org",
+        "plana.aero",
+        "lisner.co.kr"
+      ]
+    },
+    {
+      "field": "domain",
+      "filled_count": 18738,
+      "total_count": 21855,
+      "fill_rate": 85.74,
+      "samples": [
+        "whosgood.org",
+        "plana.aero",
+        "lisner.co.kr"
+      ]
+    },
+    {
+      "field": "company_size",
+      "filled_count": 18195,
+      "total_count": 21855,
+      "fill_rate": 83.25,
+      "samples": [
+        "T0",
+        "T3",
+        "T5"
+      ]
+    },
+    {
+      "field": "hs_all_owner_ids",
+      "filled_count": 17927,
+      "total_count": 21855,
+      "fill_rate": 82.03,
+      "samples": [
+        "2020905854",
+        "23747253",
+        "233918224"
+      ]
+    },
+    {
+      "field": "hubspot_owner_id",
+      "filled_count": 17750,
+      "total_count": 21855,
+      "fill_rate": 81.22,
+      "samples": [
+        "2020905854",
+        "23747253",
+        "233918224"
+      ]
+    },
+    {
+      "field": "hs_all_accessible_team_ids",
+      "filled_count": 16556,
+      "total_count": 21855,
+      "fill_rate": 75.75,
+      "samples": [
+        "348975831",
+        "348975740;353467372",
+        "348975740"
+      ]
+    },
+    {
+      "field": "hs_all_team_ids",
+      "filled_count": 16556,
+      "total_count": 21855,
+      "fill_rate": 75.75,
+      "samples": [
+        "348975831",
+        "348975740",
+        "348975831;348975857"
+      ]
+    },
+    {
+      "field": "numberofemployees",
+      "filled_count": 14596,
+      "total_count": 21855,
+      "fill_rate": 66.79,
+      "samples": [
+        "26",
+        "18",
+        "470"
+      ]
+    },
+    {
+      "field": "companynumber2023",
+      "filled_count": 13774,
+      "total_count": 21855,
+      "fill_rate": 63.02,
+      "samples": [
+        "1218174434",
+        "4088176042",
+        "3678700428"
+      ]
+    },
+    {
+      "field": "address",
+      "filled_count": 13335,
+      "total_count": 21855,
+      "fill_rate": 61.02,
+      "samples": [
+        "서울 영등포구 국제금융로 10, 42층 4240호",
+        "경기 용인시 기흥구 기흥로 58-1, A동 1801호",
+        "서울 강남구 선릉로93길 27, 9층"
+      ]
+    },
+    {
+      "field": "description",
+      "filled_count": 12095,
+      "total_count": 21855,
+      "fill_rate": 55.34,
+      "samples": [
+        "Who's Good is Asia's first AI-driven ESG insight provider. Established in 2013, Who's Good is a sust",
+        "PLANA is a company developing a hybrid AAM eVTOL. PLANA aims to create a new and innovative future m",
+        "리스너 스마트팩토리 is a futuristic factory that automates and digitizes the entire manufacturing process usi"
+      ]
+    },
+    {
+      "field": "notes_last_updated",
+      "filled_count": 11859,
+      "total_count": 21855,
+      "fill_rate": 54.26,
+      "samples": [
+        "2022-10-25T06:02:05.589Z",
+        "2025-10-02T04:57:37.545Z",
+        "2025-11-11T01:32:45.009Z"
+      ]
+    },
+    {
+      "field": "city",
+      "filled_count": 11781,
+      "total_count": 21855,
+      "fill_rate": 53.91,
+      "samples": [
+        "경기",
+        "서울",
+        "부산"
+      ]
+    },
+    {
+      "field": "company_type",
+      "filled_count": 11613,
+      "total_count": 21855,
+      "fill_rate": 53.14,
+      "samples": [
+        "stock-companies",
+        "limited-compaines",
+        "school"
+      ]
+    },
+    {
+      "field": "hs_analytics_last_visit_timestamp",
+      "filled_count": 11424,
+      "total_count": 21855,
+      "fill_rate": 52.27,
+      "samples": [
+        "2023-04-05T05:58:00Z",
+        "2023-08-10T03:04:00Z",
+        "2023-01-05T06:02:00Z"
+      ]
+    },
+    {
+      "field": "hs_analytics_first_visit_timestamp",
+      "filled_count": 11404,
+      "total_count": 21855,
+      "fill_rate": 52.18,
+      "samples": [
+        "2022-09-27T04:58:00Z",
+        "2022-08-02T01:08:00Z",
+        "2022-09-13T23:56:00Z"
+      ]
+    },
+    {
+      "field": "hs_analytics_last_timestamp",
+      "filled_count": 11404,
+      "total_count": 21855,
+      "fill_rate": 52.18,
+      "samples": [
+        "2023-04-05T06:06:00Z",
+        "2023-08-10T03:04:00Z",
+        "2023-01-05T06:02:00Z"
+      ]
+    },
+    {
+      "field": "first_conversion_date",
+      "filled_count": 11012,
+      "total_count": 21855,
+      "fill_rate": 50.39,
+      "samples": [
+        "2022-09-27T05:00:07.647Z",
+        "2022-08-04T04:13:38.694Z",
+        "2022-09-13T23:56:00.858Z"
+      ]
+    },
+    {
+      "field": "first_conversion_event_name",
+      "filled_count": 11012,
+      "total_count": 21855,
+      "fill_rate": 50.39,
+      "samples": [
+        "INHR+ Launch Seminar: Part1. 성과관리의 모든 것: 2209 INHR+ 출시세미나",
+        "2208 inHR 온보딩 세미나",
+        "UNLIMITED 22, 채용의 한계를 넘다.: Unlimited 2022 - 신규"
+      ]
+    },
+    {
+      "field": "country",
+      "filled_count": 11001,
+      "total_count": 21855,
+      "fill_rate": 50.34,
+      "samples": [
+        "Korea, Republic of",
+        "United States",
+        "Germany"
+      ]
+    },
+    {
+      "field": "notes_last_contacted",
+      "filled_count": 10779,
+      "total_count": 21855,
+      "fill_rate": 49.32,
+      "samples": [
+        "2022-10-25T06:02:05.589Z",
+        "2025-10-02T04:57:37.545Z",
+        "2025-11-11T01:32:45.009Z"
+      ]
+    },
+    {
+      "field": "hs_last_sales_activity_timestamp",
+      "filled_count": 8624,
+      "total_count": 21855,
+      "fill_rate": 39.46,
+      "samples": [
+        "2023-04-23T23:24:26.205Z",
+        "2022-10-31T02:02:32.310Z",
+        "2025-10-02T08:15:43.935Z"
+      ]
+    },
+    {
+      "field": "industry",
+      "filled_count": 8257,
+      "total_count": 21855,
+      "fill_rate": 37.78,
+      "samples": [
+        "COMPUTER_SOFTWARE",
+        "DEFENSE_SPACE",
+        "MECHANICAL_OR_INDUSTRIAL_ENGINEERING"
+      ]
+    },
+    {
+      "field": "hs_last_sales_activity_type",
+      "filled_count": 8210,
+      "total_count": 21855,
+      "fill_rate": 37.57,
+      "samples": [
+        "EMAIL_OPEN",
+        "FORM_SUBMITTED",
+        "EMAIL_CLICK"
+      ]
+    },
+    {
+      "field": "hs_analytics_last_touch_converting_campaign",
+      "filled_count": 7760,
+      "total_count": 21855,
+      "fill_rate": 35.51,
+      "samples": [
+        "0ba9843a-2fb8-4ebd-a35b-f8134bb63c77",
+        "1dfdd0cc-ac59-490e-a261-8355d3ad1074",
+        "058efaa2-b681-4714-ac2c-6a040619f606"
+      ]
+    },
+    {
+      "field": "hs_analytics_first_touch_converting_campaign",
+      "filled_count": 7087,
+      "total_count": 21855,
+      "fill_rate": 32.43,
+      "samples": [
+        "0ba9843a-2fb8-4ebd-a35b-f8134bb63c77",
+        "1dfdd0cc-ac59-490e-a261-8355d3ad1074",
+        "058efaa2-b681-4714-ac2c-6a040619f606"
+      ]
+    },
+    {
+      "field": "annualrevenue",
+      "filled_count": 6757,
+      "total_count": 21855,
+      "fill_rate": 30.92,
+      "samples": [
+        "10000000",
+        "10000000000",
+        "1000000"
+      ]
+    },
+    {
+      "field": "closedate",
+      "filled_count": 6567,
+      "total_count": 21855,
+      "fill_rate": 30.05,
+      "samples": [
+        "2022-06-21T06:22:03.475Z",
+        "2023-04-26T12:36:20.342Z",
+        "2023-10-13T02:05:45.185Z"
+      ]
+    },
+    {
+      "field": "days_to_close",
+      "filled_count": 6567,
+      "total_count": 21855,
+      "fill_rate": 30.05,
+      "samples": [
+        "68",
+        "377",
+        "546"
+      ]
+    },
+    {
+      "field": "founded_year",
+      "filled_count": 6136,
+      "total_count": 21855,
+      "fill_rate": 28.08,
+      "samples": [
+        "2013",
+        "2021",
+        "1929"
+      ]
+    },
+    {
+      "field": "state",
+      "filled_count": 5920,
+      "total_count": 21855,
+      "fill_rate": 27.09,
+      "samples": [
+        "Seoul",
+        "Gyeonggi-do",
+        "Busan"
+      ]
+    },
+    {
+      "field": "linkedin_company_page",
+      "filled_count": 5643,
+      "total_count": 21855,
+      "fill_rate": 25.82,
+      "samples": [
+        "https://www.linkedin.com/company/who%27s-good",
+        "https://www.linkedin.com/company/plana-aero",
+        "https://www.linkedin.com/company/sony-music-entertainment"
+      ]
+    },
+    {
+      "field": "zip",
+      "filled_count": 5325,
+      "total_count": 21855,
+      "fill_rate": 24.37,
+      "samples": [
+        "150-010",
+        "446-903",
+        "10022"
+      ]
+    },
+    {
+      "field": "employee_number",
+      "filled_count": 4722,
+      "total_count": 21855,
+      "fill_rate": 21.61,
+      "samples": [
+        "319",
+        "572",
+        "80"
+      ]
+    },
+    {
+      "field": "first_cleansing_date",
+      "filled_count": 3909,
+      "total_count": 21855,
+      "fill_rate": 17.89,
+      "samples": [
+        "2025-03-07",
+        "2025-04-22",
+        "2025-03-14"
+      ]
+    },
+    {
+      "field": "phone",
+      "filled_count": 3685,
+      "total_count": 21855,
+      "fill_rate": 16.86,
+      "samples": [
+        "+82221328133",
+        "2128337373",
+        "+82 70-4641-6880"
+      ]
+    },
+    {
+      "field": "hr_______",
+      "filled_count": 2548,
+      "total_count": 21855,
+      "fill_rate": 11.66,
+      "samples": [
+        "churn",
+        "customer"
+      ]
+    },
+    {
+      "field": "hs_total_deal_value",
+      "filled_count": 2307,
+      "total_count": 21855,
+      "fill_rate": 10.56,
+      "samples": [
+        "6200000.0",
+        "0.0",
+        "23600000.0"
+      ]
+    },
+    {
+      "field": "facebook_company_page",
+      "filled_count": 2244,
+      "total_count": 21855,
+      "fill_rate": 10.27,
+      "samples": [
+        "https://www.facebook.com/whosgood/",
+        "https://facebook.com/gubgoo",
+        "https://facebook.com/sonymusickorea"
+      ]
+    },
+    {
+      "field": "company_products",
+      "filled_count": 2234,
+      "total_count": 21855,
+      "fill_rate": 10.22,
+      "samples": [
+        "acca-new-obtained",
+        "acca-new--expired;acca-old-expired;ats-expired",
+        "acca-new--expired"
+      ]
+    },
+    {
+      "field": "hdot_recruitment_customer_type",
+      "filled_count": 2109,
+      "total_count": 21855,
+      "fill_rate": 9.65,
+      "samples": [
+        "customer",
+        "churn",
+        "new"
+      ]
+    },
+    {
+      "field": "total_revenue",
+      "filled_count": 1801,
+      "total_count": 21855,
+      "fill_rate": 8.24,
+      "samples": [
+        "11400000.0",
+        "0.0",
+        "6200000"
+      ]
+    },
+    {
+      "field": "recent_deal_amount",
+      "filled_count": 1691,
+      "total_count": 21855,
+      "fill_rate": 7.74,
+      "samples": [
+        "11400000.0",
+        "6200000",
+        "2300000.0"
+      ]
+    },
+    {
+      "field": "ats",
+      "filled_count": 1200,
+      "total_count": 21855,
+      "fill_rate": 5.49,
+      "samples": [
+        "만료",
+        "없음",
+        "보유"
+      ]
+    },
+    {
+      "field": "company_number",
+      "filled_count": 1200,
+      "total_count": 21855,
+      "fill_rate": 5.49,
+      "samples": [
+        "1028144434",
+        "1428141060",
+        "1098610570"
+      ]
+    },
+    {
+      "field": "dev",
+      "filled_count": 1200,
+      "total_count": 21855,
+      "fill_rate": 5.49,
+      "samples": [
+        "없음",
+        "보유",
+        "만료"
+      ]
+    },
+    {
+      "field": "hs_additional_domains",
+      "filled_count": 1031,
+      "total_count": 21855,
+      "fill_rate": 4.72,
+      "samples": [
+        "sonymusic.com",
+        "inter-lab.com",
+        "cprocam.com"
+      ]
+    },
+    {
+      "field": "hdot_customer_product",
+      "filled_count": 918,
+      "total_count": 21855,
+      "fill_rate": 4.2,
+      "samples": [
+        "competency-test",
+        "inseed",
+        "competency-test;ats"
+      ]
+    },
+    {
+      "field": "contract_amount_before",
+      "filled_count": 851,
+      "total_count": 21855,
+      "fill_rate": 3.89,
+      "samples": [
+        "5000000",
+        "2000000",
+        "1100000"
+      ]
+    },
+    {
+      "field": "address2",
+      "filled_count": 816,
+      "total_count": 21855,
+      "fill_rate": 3.73,
+      "samples": [
+        "RM 2316",
+        "Tower 1",
+        "Floor 1, Suite 16"
+      ]
+    },
+    {
+      "field": "h_____deal_stage_matching_24___",
+      "filled_count": 721,
+      "total_count": 21855,
+      "fill_rate": 3.3,
+      "samples": [
+        "DEAL X",
+        "Action (계산서 발행)",
+        "Desire 1 (인사팀 검토)"
+      ]
+    },
+    {
+      "field": "customer_painpoint",
+      "filled_count": 696,
+      "total_count": 21855,
+      "fill_rate": 3.18,
+      "samples": [
+        "모름",
+        "지원자 선별",
+        "상시채용 관리"
+      ]
+    },
+    {
+      "field": "hdot_evaluation_customer_type",
+      "filled_count": 657,
+      "total_count": 21855,
+      "fill_rate": 3.01,
+      "samples": [
+        "customer",
+        "churn",
+        "new"
+      ]
+    },
+    {
+      "field": "arcade_plays_in_last_30d",
+      "filled_count": 602,
+      "total_count": 21855,
+      "fill_rate": 2.75,
+      "samples": [
+        "4",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "field": "arcade_plays_in_last_7d",
+      "filled_count": 602,
+      "total_count": 21855,
+      "fill_rate": 2.75,
+      "samples": [
+        "4",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "field": "arcade_plays_in_last_day",
+      "filled_count": 602,
+      "total_count": 21855,
+      "fill_rate": 2.75,
+      "samples": [
+        "4",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "field": "hs_all_assigned_business_unit_ids",
+      "filled_count": 522,
+      "total_count": 21855,
+      "fill_rate": 2.39,
+      "samples": [
+        "0"
+      ]
+    },
+    {
+      "field": "competency_test_usage_2024",
+      "filled_count": 408,
+      "total_count": 21855,
+      "fill_rate": 1.87,
+      "samples": [
+        "13",
+        "124",
+        "154"
+      ]
+    },
+    {
+      "field": "competency_test_usage_2023",
+      "filled_count": 388,
+      "total_count": 21855,
+      "fill_rate": 1.78,
+      "samples": [
+        "222",
+        "918",
+        "35"
+      ]
+    },
+    {
+      "field": "annual_hires",
+      "filled_count": 293,
+      "total_count": 21855,
+      "fill_rate": 1.34,
+      "samples": [
+        "100",
+        "40",
+        "30"
+      ]
+    },
+    {
+      "field": "competency_test_usage_2022",
+      "filled_count": 244,
+      "total_count": 21855,
+      "fill_rate": 1.12,
+      "samples": [
+        "687",
+        "140",
+        "41"
+      ]
+    },
+    {
+      "field": "a",
+      "filled_count": 220,
+      "total_count": 21855,
+      "fill_rate": 1.01,
+      "samples": [
+        "jhseo@miraetechwin.net",
+        "jr4081@bsco.co.kr",
+        "kkm@sysmate.com"
+      ]
+    },
+    {
+      "field": "c",
+      "filled_count": 220,
+      "total_count": 21855,
+      "fill_rate": 1.01,
+      "samples": [
+        "서지훈과장",
+        "임정란과장",
+        "김경미수석"
+      ]
+    },
+    {
+      "field": "daouoffice_customer",
+      "filled_count": 86,
+      "total_count": 21855,
+      "fill_rate": 0.39,
+      "samples": [
+        "true"
+      ]
+    },
+    {
+      "field": "engagements_last_meeting_booked",
+      "filled_count": 29,
+      "total_count": 21855,
+      "fill_rate": 0.13,
+      "samples": [
+        "2022-11-07T06:00:00Z",
+        "2022-12-15T01:00:00Z",
+        "2023-03-08T07:00:00Z"
+      ]
+    }
+  ]
+}

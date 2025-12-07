@@ -84,6 +84,12 @@ python -m src.engagement_etl.deal_sync
 
 # Deal 전체 동기화
 python -m src.engagement_etl.deal_sync --full-sync
+
+# HubSpot Users (Owners) 동기화
+python -m src.engagement_etl.hubspot_user_sync
+
+# HubSpot Users Backfill (Deals 참조 기준)
+python -m src.engagement_etl.backfill_hubspot_users
 ```
 
 ## 데이터 모델
@@ -95,6 +101,7 @@ python -m src.engagement_etl.deal_sync --full-sync
 | `engagement_events` | 참여 이벤트 로그 |
 | `deals` | HubSpot Deal 정보 |
 | `deal_contacts` | Deal-Contact 연결 (N:M) |
+| `hubspot_users` | HubSpot 사용자 (Owner) 정보 |
 | `email_campaigns` | 이메일 캠페인 정보 |
 | `forms` | HubSpot 폼 정보 |
 | `etl_logs` | ETL 실행 이력 |
